@@ -18,8 +18,9 @@ Backend
 Other
 
 - Documentation
-  - [MkDocs](https://www.mkdocs.org/)
-  - [MkDocstrings](https://mkdocstrings.github.io/)
+  - React Styleguidist
+  - React Docgen
+  - Markdown
 
 Recommended VS Code extensions
 

@@ -9,15 +9,14 @@ This wiki is the main source of documentation for developers working on the POOP
 
 ## Quick navigation
 
-| About POOPS Volunteer Tracking      | Project Requirements          | Getting Started          | Project Timeline    |
-|----------------------------|-------------------------------|--------------------------|---------------------|
-| <img src="./images/icons/help.png" width="50%"> | <img src="./images/icons/users.png" width="50%"> | <img src="./images/icons/tools.png" width="50%"> | <img src="./images/icons/database.png" width="50%"> |
-| [About POOPS Volunteer Tracking](POOPS-Volunteer-Tracking-Overview) | [Project Requirements](Project-Requirements)       | [Getting Started](Getting-Started) | [Project Timeline](Project-Timeline)|
-| About POOPS Volunteer Tracking - what, why and goals | Description of project requirements | A step-by-step guide to getting started | How the project is run |
+| Overview                                             | Project Requirements                         | Getting Started                         | Good Practices                      | Branding Guidlines                         | Tech Stack                       |
+| ---------------------------------------------------- | -------------------------------------------- | --------------------------------------- | ----------------------------------- | ------------------------------------------ | -------------------------------- |
+| [Overview](POOPS-Volunteer-Tracking-Overview)        | [Project Requirements](Project-Requirements) | [Getting Started](Getting-Started)      | [Good Practices](Good-Practices)    | [Branding Guidelines](Branding-Guidelines) | [Tech Stack](Tech-Stack)         |
+| About POOPS Volunteer Tracking - what, why and goals | Description of project requirements          | A step-by-step guide to getting started | Good software development practices | Branding resources                         | Technologies used in development |
 
 ## Questions or need help?
 
 Feel free to post in our [Discord][discord] if you have any questions.
 
-[discord]: http://discord.codersforcauses.org 
+[discord]: http://discord.codersforcauses.org
 [website]: https://www.poopswa.org.au/

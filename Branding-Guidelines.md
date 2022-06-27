@@ -1,0 +1,15 @@
+### Logos
+
+* POOPS Provided Logos can be found [here](https://www.dropbox.com/scl/fo/qlr56x6olkfeez9wvo9o3/h?dl=0&rlkey=yzkiez1go0j31zk91ct1htjgi)
+
+### Fonts
+
+* To be decided
+
+### Styling
+
+* Profile pictures should be circular
+
+### Colours
+
+* To be decided
