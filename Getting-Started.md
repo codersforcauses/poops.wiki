@@ -1,10 +1,10 @@
-### First Steps
+## First Steps
 
 1. We will be using Discord to communicate throughout the project, make sure you join the server in [Discord](http://discord.codersforcauses.org/) and give a quick intro so we know who you are and what team you're in. Important information will still be sent to you via email.
 2. In order to keep track of work and assign tasks we will be using Github. We will be creating Github issues which represent pieces of work that need to be done. Ensure you have a Github account. Our committee will add you as contributor to the project repositories that you are working on.
 3. Install the relevant software listed below
 
-### Tools Check List
+## Tools Check List
 
 - [Git](https://git-scm.com/) - Version control system.
 - [Node](https://nodejs.org/en/) - Used for building web applications
@@ -20,7 +20,7 @@ From the command line, use these commands to check that the tools installed corr
 They should all return something, if not please reach out to our committee member
 (Again, we will check everybody got the environment ready for coding on our first project meeting day, so don't worry if you can't get it right for the moment)
 
-### Getting Started
+## Getting Started
 
 First, install the dependencies:
 
@@ -42,7 +42,7 @@ You can start editing the page by modifying `pages/index.tsx`. The page auto-upd
 
 The `pages/api` directory is mapped to `/api/*`. Files in this directory are treated as [API routes](https://nextjs.org/docs/api-routes/introduction) instead of React pages.
 
-### Workflow
+## Workflow
 
 We will be breaking the project down into small chunks of work and creating a Github issue to keep track of each of them.
 

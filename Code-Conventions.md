@@ -1,8 +1,8 @@
-### Linting
+## Linting
 
 - Be sure to enable {format on save} on VS Code.
 
-### Naming Conventions
+## Naming Conventions
 
 - All filenames should be lowercase
   - `index.tsx`
@@ -11,11 +11,11 @@
 - All variable names should use **Camel Case** when appropriate
   - `variableName`
 
-### Folder conventions
+## Folder conventions
 
 - All components should be within a folder
 - The main file within components should be `index.tsx`
 
-### Documentation
+## Documentation
 
 - Code should be documented

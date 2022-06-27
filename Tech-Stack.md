@@ -1,4 +1,4 @@
-Frontend
+## Frontend
 
 - Client
   - [NextJS](https://nextjs.org/)
@@ -9,20 +9,20 @@ Frontend
   - [Jest](https://jestjs.io/)
   - [Cypress](https://www.cypress.io/)
 
-Backend
+## Backend
 
 - [Firebase](https://firebase.google.com/)
   - Authentication
   - Cloud Firestore (noSQL)
 
-Other
+## Other
 
 - Documentation
   - React Styleguidist
   - React Docgen
   - Markdown
 
-Recommended VS Code extensions
+## Recommended VS Code extensions
 
 - ESLint
 - Prettier

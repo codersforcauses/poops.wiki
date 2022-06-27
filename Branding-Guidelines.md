@@ -1,15 +1,15 @@
-### Logos
+## Logos
 
-* POOPS Provided Logos can be found [here](https://www.dropbox.com/scl/fo/qlr56x6olkfeez9wvo9o3/h?dl=0&rlkey=yzkiez1go0j31zk91ct1htjgi)
+- POOPS Provided Logos can be found [here](https://www.dropbox.com/scl/fo/qlr56x6olkfeez9wvo9o3/h?dl=0&rlkey=yzkiez1go0j31zk91ct1htjgi)
 
-### Fonts
+## Fonts
 
-* To be decided
+- To be decided
 
-### Styling
+## Styling
 
-* Profile pictures should be circular
+- Profile pictures should be circular
 
-### Colours
+## Colours
 
-* To be decided
+- To be decided
