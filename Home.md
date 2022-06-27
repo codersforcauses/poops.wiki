@@ -9,7 +9,7 @@ This wiki is the main source of documentation for developers working on the POOP
 
 ## Quick navigation
 
-| Overview                                             | Project Requirements                         | Getting Started                         | Code Conventions                      | Branding Guidlines                         | Tech Stack                       |
+| Overview                                             | Project Requirements                         | Getting Started                         | Code Conventions                      | Branding Guidelines                         | Tech Stack                       |
 | ---------------------------------------------------- | -------------------------------------------- | --------------------------------------- | ----------------------------------- | ------------------------------------------ | -------------------------------- |
 | [Overview](POOPS-Volunteer-Tracking-Overview)        | [Project Requirements](Project-Requirements) | [Getting Started](Getting-Started)      | [Code Conventions](Code-Conventions)    | [Branding Guidelines](Branding-Guidelines) | [Tech Stack](Tech-Stack)         |
 | About POOPS Volunteer Tracking - what, why and goals | Description of project requirements          | A step-by-step guide to getting started | Code conventions to follow | Branding resources                         | Technologies used in development |
