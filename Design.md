@@ -6,7 +6,7 @@ The Figma design can be found [here](https://www.figma.com/file/wNPsWJtPY9RVGQ6s
 
 * Name: string(100)
 * Phones: string(250)
-Free text during editing - sometimes these will say things like "Speak to her daughter Anne on 0400 000 000"
+* Free text during editing - sometimes these will say things like "Speak to her daughter Anne on 0400 000 000"
 [once saved, preferably then rendered with <a href="sms:..."> where mobile number(s) can be detected within the string, or <a href="tel:..."> for others]
 * Email: string(250), read-only view rendered with <a href="mailto:...>
 * Tags: string(250)
