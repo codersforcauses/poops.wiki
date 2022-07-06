@@ -4,7 +4,7 @@
 
 ## Fonts
 
-- To be decided
+- [Roboto](https://fonts.google.com/specimen/Roboto#standard-styles)
 
 ## Styling
 
