@@ -12,4 +12,7 @@
 
 ## Colours
 
-- To be decided
+- primary: '#ce283d'
+- dark-red': '#a52a2a'
+- white: '#ffffff'
+- black: '#000000'
