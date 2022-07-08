@@ -4,7 +4,7 @@
 
 ## Fonts
 
-- To be decided
+- [Roboto](https://fonts.google.com/specimen/Roboto#standard-styles)
 
 ## Styling
 
@@ -12,4 +12,7 @@
 
 ## Colours
 
-- To be decided
+- primary: '#ce283d'
+- dark-red': '#a52a2a'
+- white: '#ffffff'
+- black: '#000000'
