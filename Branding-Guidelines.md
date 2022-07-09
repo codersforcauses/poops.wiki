@@ -16,3 +16,7 @@
 - dark-red': '#a52a2a'
 - white: '#ffffff'
 - black: '#000000'
+
+## Button
+
+className='mx-auto mt-2 w-fit rounded-lg bg-primary py-1 px-4 text-lg text-white focus:outline-primary shadow-md active:bg-dark-red'
