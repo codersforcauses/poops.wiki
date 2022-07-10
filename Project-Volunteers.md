@@ -5,7 +5,7 @@
 - Ivy Bui
 - Dom Cain
 - Nicholas Choong
-- Nicholas Michelin
+- Nicholas Michlin
 - Glen Nguyen
   
 ## Project Helpers
