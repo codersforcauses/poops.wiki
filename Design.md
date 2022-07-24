@@ -10,7 +10,7 @@ The Figma design can be found [here](https://www.figma.com/file/wNPsWJtPY9RVGQ6s
 * Free text during editing - sometimes these will say things like "Speak to her daughter Anne on 0400 000 000"
 [once saved, preferably then rendered with <a href="sms:..."> where mobile number(s) can be detected within the string, or <a href="tel:..."> for others]
 * Email: string(250), read-only view rendered with <a href="mailto:...>
-* Tags: string(250)
+* Tags: string(250) (hidden)
 Multi-select plus custom new tags.  These to be used for grouping / search tags similar to "Labels" in Google Contacts.
 Default initial tag options: Clients, Coordinator, Volunteers.
 * Address: string(250)
@@ -23,7 +23,7 @@ New contact Region should default to user profile region.
 * Notes: string(max)
 * Contacts: [Contact](#Contact)[]
 * Visits: [Visit](#Visit)[]
-* In-progress: boolean
+* In-progress: boolean (hidden)
 * Total Visits: int
 * Distance Walked: int
 
@@ -55,3 +55,4 @@ Hint "How far is this client for a round-trip visit from your home or normal tra
 * CommuteMethod: default based on prior client visit, [single-select supporting custom values](https://ej2.syncfusion.com/react/demos/#/bootstrap5/combo-box/custom-value):
 Drive, Walk, Public Transport, other free-text
 * Notes: string(max)
+* In-progress: boolean (hidden)
