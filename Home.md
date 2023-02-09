@@ -5,7 +5,9 @@ Welcome to **POOPS Volunteer Tracking** - a mobile first web app that volunteers
 
 It is being developed by Coders For Causes with student volunteers.
 
-This wiki is the main source of documentation for developers working on the POOPS project. If this is your first time hearing about POOPS, we recommend taking a look at [their website][website].
+This wiki is a source of documentation for developers working on the POOPS project. If this is your first time hearing about POOPS, we recommend taking a look at [their website][website].
+
+For more technical documentation, feel free to take a look [here](https://codersforcauses.github.io/poops).
 
 ## Quick navigation
 
