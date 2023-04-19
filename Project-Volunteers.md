@@ -1,5 +1,5 @@
 ## Project Manager
-- Jun Han Yap
+- Jun Yap
 
 ## Committee
 - Ivy Bui
@@ -13,7 +13,7 @@
 - Arun Muthu
 - Jeremiah Pinto
   
-## Project Members 
+## Project Members Winter 2022
 - Dyland Chengtong To
 - Adam WIlliam Wilkinson
 - Danish Hilmann
@@ -30,4 +30,21 @@
 - Minh Smith
 - Maaz Ahmed
 - Jake Lyell
+
+## Project Members Summer 2022/2023
+- Dylan Chengtong To
+- Josiah Fok
+- Justin Liang
+- Kyle Leung
+- Feifan Wu
+- James van de Ven
+- Jinseok Oh
+- John Kosonlawat
+- Zach Manson
+- Ebuka Anwasi
+- Amy Neve
+- Hui-Xin Yang
+- Mihyeon Jeon
+- Yun-Chuan Kung
+- Jordan Thompson-Giang
   
